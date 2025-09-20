@@ -1,0 +1,1 @@
+enum ExamType { professional, subProfessional }

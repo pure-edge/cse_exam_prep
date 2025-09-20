@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252299950151",
+    "project_id": "cse-exam-prep-app",
+    "storage_bucket": "cse-exam-prep-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252299950151:android:65942edf6766554b161962",
+        "android_client_info": {
+          "package_name": "com.example.cse_exam_prep_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8eVOJOvnBnF4rX04Moh9xPCguq_Etf10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
