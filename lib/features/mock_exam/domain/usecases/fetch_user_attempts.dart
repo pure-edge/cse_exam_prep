@@ -6,6 +6,7 @@ import '../repositories/mock_exam_repository.dart';
 
 class FetchUserAttempts {
   final MockExamRepository repository;
+
   FetchUserAttempts(this.repository);
 
   Future<Either<Failure, List<ExamResult>>> call({

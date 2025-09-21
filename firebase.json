@@ -1,1 +1,34 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"cse-exam-prep-app","appId":"1:252299950151:android:65942edf6766554b161962","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"cse-exam-prep-app","configurations":{"android":"1:252299950151:android:65942edf6766554b161962","web":"1:252299950151:web:85b5f63314c9a293161962"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "cse-exam-prep-app",
+          "appId": "1:252299950151:android:65942edf6766554b161962",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "cse-exam-prep-app",
+          "configurations": {
+            "android": "1:252299950151:android:65942edf6766554b161962",
+            "web": "1:252299950151:web:85b5f63314c9a293161962"
+          }
+        }
+      }
+    }
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}
