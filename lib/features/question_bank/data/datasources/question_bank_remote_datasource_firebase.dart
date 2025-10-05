@@ -33,10 +33,11 @@ class QuestionBankRemoteDataSourceFirebase
         .where('category', isEqualTo: categoryStr);
     if (limit != null) q = q.limit(limit);
     // offset handling via startAfterDocument would require paging cursors; simple offset fetch:
-    if (offset != null && offset > 0)
+    if (offset != null && offset > 0) {
       q = q
           .limit((offset + (limit ?? 50)))
           .orderBy(FieldPath.documentId); // best-effort
+    }
     final snap = await q.get();
     return snap.docs.map((d) {
       final data = Map<String, dynamic>.from(d.data() as Map<String, dynamic>);

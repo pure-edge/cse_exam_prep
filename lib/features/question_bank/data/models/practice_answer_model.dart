@@ -12,6 +12,7 @@ class PracticeAnswerModel extends PracticeAnswer {
     required super.category,
   });
 
+  // convert a Map to PracticeAnswerModel
   factory PracticeAnswerModel.fromMap(Map<String, dynamic> map) {
     DateTime parseTs(dynamic v) {
       if (v == null) return DateTime.now();
@@ -43,6 +44,7 @@ class PracticeAnswerModel extends PracticeAnswer {
     );
   }
 
+  // convert PracticeAnswerModel to Map
   Map<String, dynamic> toMap() => {
     'questionId': questionId,
     'selectedOptionId': selectedOptionId,

@@ -1,5 +1,5 @@
-import 'package:cse_exam_prep_app/features/mock_exam/domain/entities/category.dart';
 import 'package:dartz/dartz.dart';
+import '../../../mock_exam/domain/entities/category.dart';
 import '../../../../core/error/failure.dart';
 import '../entities/progress_summary.dart';
 import '../entities/category_progress.dart';
