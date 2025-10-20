@@ -1,11 +1,9 @@
-import 'package:equatable/equatable.dart';
-
 enum ExamLevel { professional, subProfessional }
 
 /// Added user roles for authorization
 enum UserRole { client, admin, reviewer }
 
-class UserProfile extends Equatable {
+class UserProfile {
   final String id;
   final String email;
   final String? displayName;
@@ -51,17 +49,4 @@ class UserProfile extends Equatable {
       role: role ?? this.role,
     );
   }
-
-  @override
-  List<Object?> get props => [
-    id,
-    email,
-    displayName,
-    photoUrl,
-    examLevel,
-    examDate,
-    createdAt,
-    updatedAt,
-    role,
-  ];
 }

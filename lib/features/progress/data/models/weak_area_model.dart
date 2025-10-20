@@ -4,16 +4,11 @@ import '../../domain/entities/weak_area.dart';
 
 class WeakAreaModel extends WeakArea {
   const WeakAreaModel({
-    required QuestionCategory category,
-    required double accuracy,
-    required int attempts,
-    String? note,
-  }) : super(
-         category: category,
-         accuracy: accuracy,
-         attempts: attempts,
-         note: note,
-       );
+    required super.category,
+    required super.accuracy,
+    required super.attempts,
+    super.note,
+  });
 
   factory WeakAreaModel.fromMap(Map<String, dynamic> map) {
     QuestionCategory parseCategory(String? s) {

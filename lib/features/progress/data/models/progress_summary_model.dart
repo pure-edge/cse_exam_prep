@@ -5,22 +5,14 @@ import 'weak_area_model.dart';
 
 class ProgressSummaryModel extends ProgressSummary {
   const ProgressSummaryModel({
-    required String userId,
-    required int totalPracticeAttempts,
-    required int totalCorrect,
-    required double overallAverageScore,
-    List<CategoryProgressModel>? categoryBreakdown,
-    List<PerformanceEntryModel>? trend,
-    List<WeakAreaModel>? weakAreas,
-  }) : super(
-         userId: userId,
-         totalPracticeAttempts: totalPracticeAttempts,
-         totalCorrect: totalCorrect,
-         overallAverageScore: overallAverageScore,
-         categoryBreakdown: categoryBreakdown,
-         trend: trend,
-         weakAreas: weakAreas,
-       );
+    required super.userId,
+    required super.totalPracticeAttempts,
+    required super.totalCorrect,
+    required super.overallAverageScore,
+    List<CategoryProgressModel>? super.categoryBreakdown,
+    List<PerformanceEntryModel>? super.trend,
+    super.weakAreas,
+  });
 
   factory ProgressSummaryModel.fromMap(Map<String, dynamic> map) {
     List<CategoryProgressModel>? cats;

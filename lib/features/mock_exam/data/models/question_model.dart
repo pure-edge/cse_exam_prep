@@ -5,26 +5,16 @@ import '../../domain/entities/category.dart';
 
 class QuestionModel extends Question {
   const QuestionModel({
-    required String id,
-    required String text,
-    required List<OptionModel> options,
-    required String correctOptionId,
-    String? explanation,
-    required QuestionCategory category,
-    int? difficulty,
-    DateTime? createdAt,
-    DateTime? updatedAt,
-  }) : super(
-         id: id,
-         text: text,
-         options: options,
-         correctOptionId: correctOptionId,
-         explanation: explanation,
-         category: category,
-         difficulty: difficulty,
-         createdAt: createdAt,
-         updatedAt: updatedAt,
-       );
+    required super.id,
+    required super.text,
+    required List<OptionModel> super.options,
+    required super.correctOptionId,
+    super.explanation,
+    required super.category,
+    super.difficulty,
+    super.createdAt,
+    super.updatedAt,
+  });
 
   factory QuestionModel.fromMap(Map<String, dynamic> map, String id) {
     List<OptionModel> options = [];
